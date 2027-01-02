@@ -561,14 +561,14 @@ public final class MainActivity extends PanelActivity {
         showLost(R.string.lost_title, why, () -> launch(null));
     }
 
-    /** Back hides the bar; without it, and unless it is for the keyboard, it opens Task View in Windows; without Windows on screen it leaves the app with Windows still running. */
+    /** Back hides the bar; without it, it does what the menu says: leaves the app with Windows still running, opens the keyboard, or opens Task View in Windows. */
     @Override
     public void onBackPressed() {
         if (session.running() && backIsEscape()) return;
         if (bar != null && bar.getVisibility() == View.VISIBLE) bar.setVisibility(View.GONE);
         else if (setup != null && setup.goBack()) return;
         else if (backForKeyboard()) return;
-        else if (session.running() && panel != null) panel.taskView();
+        else if (backForTaskView()) return;
         else if (setup != null && setup.working() || session.running()) moveTaskToBack(true);
         else finish();
     }

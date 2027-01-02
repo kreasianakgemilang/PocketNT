@@ -92,8 +92,11 @@
     <string name="awake_off">หน้าจอจะปิดตามที่ตั้งไว้ใน Android ยกเว้นเมื่อมีโปรแกรมที่ต้องใช้หน้าจอ เช่น โปรแกรมเล่นวิดีโอ</string>
     <string name="bar_keyboard">แป้นพิมพ์</string>
     <string name="keyboard_button">ปุ่มแป้นพิมพ์บนหน้าจอ</string>
-    <string name="keyboard_back">ปุ่มย้อนกลับของ Android เปิดแป้นพิมพ์</string>
-    <string name="keyboard_back_on">ตอนนี้ปุ่มย้อนกลับเปิดแป้นพิมพ์ ใช้ปุ่มหน้าแรกของ Android เพื่อออกจาก PocketNT</string>
+    <string name="back_title">ปุ่มย้อนกลับของ Android</string>
+    <string name="back_line">ปุ่มย้อนกลับของ Android: %1$s</string>
+    <string name="back_leave">ออกจาก PocketNT</string>
+    <string name="back_keyboard">เปิดแป้นพิมพ์</string>
+    <string name="back_taskview">แสดงมุมมองงาน</string>
     <string name="screen_keys">ปุ่มบนหน้าจอ</string>
     <string name="screen_keys_place">จัดวาง</string>
     <string name="screen_keys_hide">ซ่อน</string>

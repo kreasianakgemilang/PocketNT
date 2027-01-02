@@ -110,8 +110,11 @@
     <string name="awake_off">Der Bildschirm schaltet sich wie in Android eingestellt aus, aber nicht, solange ein Programm wie ein Videoplayer ihn braucht.</string>
     <string name="bar_keyboard">Tastatur</string>
     <string name="keyboard_button">Tastaturtaste auf dem Bildschirm</string>
-    <string name="keyboard_back">Androids Zurück öffnet die Tastatur</string>
-    <string name="keyboard_back_on">Zurück öffnet jetzt die Tastatur. Mit Androids Startbildschirm-Taste verlassen Sie PocketNT.</string>
+    <string name="back_title">Androids Zurück</string>
+    <string name="back_line">Androids Zurück: %1$s</string>
+    <string name="back_leave">Verlässt PocketNT</string>
+    <string name="back_keyboard">Öffnet die Tastatur</string>
+    <string name="back_taskview">Zeigt die Taskansicht</string>
     <string name="screen_keys">Tasten auf dem Bildschirm</string>
     <string name="screen_keys_place">Anordnen</string>
     <string name="screen_keys_hide">Ausblenden</string>

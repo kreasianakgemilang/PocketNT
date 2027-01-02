@@ -92,8 +92,11 @@
     <string name="awake_off">A tela desliga conforme as configurações do Android, exceto quando um programa, como um player de vídeo, precisa dela.</string>
     <string name="bar_keyboard">Teclado</string>
     <string name="keyboard_button">Botão do teclado na tela</string>
-    <string name="keyboard_back">Voltar do Android abre o teclado</string>
-    <string name="keyboard_back_on">Agora Voltar abre o teclado. Para sair do PocketNT, use o Início do Android.</string>
+    <string name="back_title">Voltar do Android</string>
+    <string name="back_line">Voltar do Android: %1$s</string>
+    <string name="back_leave">Sai do PocketNT</string>
+    <string name="back_keyboard">Abre o teclado</string>
+    <string name="back_taskview">Mostra a Vista de Tarefas</string>
     <string name="screen_keys">Teclas na tela</string>
     <string name="screen_keys_place">Posicionar</string>
     <string name="screen_keys_hide">Ocultar</string>

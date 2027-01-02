@@ -18,7 +18,7 @@ This page is about phones and tablets. The keys, the clipboard and the files on 
 | four fingers, left or right | the window to that side of the screen |
 | four fingers, up or down | the window larger or smaller |
 | tap with four fingers | the notification area |
-| Android's Back: the button, or a swipe from either edge | all windows, with the desktops under them |
+| Android's Back: the button, or a swipe from either edge | what *More* has it do: leave PocketNT, open the keyboard, or show all windows |
 
 For drawing and for marking text, turn on **One finger draws and drags, two fingers scroll** in the menu, **Display**.
 
@@ -29,9 +29,9 @@ A window that you drag by its title bar to the left or right edge of the screen 
 top all of it. Dragged away, it has its size back.
 
 The **keyboard** appears when you tap where text goes, in Edge too, with a row for Esc, Tab, Ctrl, Alt and other keys above it.
-Android's Back closes it. With the keyboard away, Back shows **Task View**: all windows, and the desktops under them, as the taskbar's button does.
-Under *More* are two other ways to open it: *Keyboard button on the screen*, a button that can be drawn to where you like it, and
-*Android's Back opens the keyboard*. With the latter, Back opens and closes the keyboard instead. If Back is a swipe on your phone, Android takes the first one to show its
+Android's Back closes it. With the keyboard away, Back does what *More* says under *Android's Back*: leaves PocketNT as it always did, opens
+and closes the keyboard, or shows **Task View**: all windows, and the desktops under them, as the taskbar's button does. Under *More* is also
+*Keyboard button on the screen*, a button that can be drawn to where you like it. If Back is a swipe on your phone, Android takes the first one to show its
 bars, and the second does as Back does. The Esc key of a keyboard of your own stays Esc for Windows.
 
 *Keys on the screen*, also under *More*, puts single keys on the desktop, such as W, A, S and D for a game. Choose them, and *Put in place* shows them: drag
@@ -178,7 +178,8 @@ The pictures of network, sound and battery open **Quick Settings**: the volume, 
 What only Android may change, such as Wi-Fi and Bluetooth, opens Android's own page. The brightness is that of PocketNT only, and a tap on the sun leaves it
 to Android again. The clock opens the notifications and a calendar.
 
-The button with two windows shows all windows, and under them the **desktops**: each has windows of its own. Android's Back shows the same. A right click on a program's button moves it to
+The button with two windows shows all windows, and under them the **desktops**: each has windows of its own. Android's Back can do that too, when
+*More* has it show Task View. A right click on a program's button moves it to
 another one.
 
 Windows keeps running when you leave the app. The notification leads back to it, or turns it off.

@@ -110,8 +110,11 @@
     <string name="awake_off">Mag-o-off ang screen ayon sa setting ng Android, pero hindi habang kailangan ito ng isang program gaya ng video player.</string>
     <string name="bar_keyboard">Keyboard</string>
     <string name="keyboard_button">Button ng keyboard sa screen</string>
-    <string name="keyboard_back">Binubuksan ng Back ng Android ang keyboard</string>
-    <string name="keyboard_back_on">Binubuksan na ng Back ang keyboard. Ang Home ng Android ang paraan para umalis sa PocketNT.</string>
+    <string name="back_title">Back ng Android</string>
+    <string name="back_line">Back ng Android: %1$s</string>
+    <string name="back_leave">Umalis sa PocketNT</string>
+    <string name="back_keyboard">Buksan ang keyboard</string>
+    <string name="back_taskview">Ipakita ang Task View</string>
     <string name="screen_keys">Mga key sa screen</string>
     <string name="screen_keys_place">Ilagay sa puwesto</string>
     <string name="screen_keys_hide">Itago</string>

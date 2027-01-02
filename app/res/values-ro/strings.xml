@@ -92,8 +92,11 @@
     <string name="awake_off">Ecranul se stinge conform setărilor Android, dar nu și când un program, de exemplu un player video, are nevoie de el.</string>
     <string name="bar_keyboard">Tastatură</string>
     <string name="keyboard_button">Butonul tastaturii pe ecran</string>
-    <string name="keyboard_back">Înapoi din Android deschide tastatura</string>
-    <string name="keyboard_back_on">Acum Înapoi deschide tastatura. Pentru a ieși din PocketNT, folosiți Acasă din Android.</string>
+    <string name="back_title">Înapoi din Android</string>
+    <string name="back_line">Înapoi din Android: %1$s</string>
+    <string name="back_leave">Iese din PocketNT</string>
+    <string name="back_keyboard">Deschide tastatura</string>
+    <string name="back_taskview">Afișează Vizualizare activități</string>
     <string name="screen_keys">Taste pe ecran</string>
     <string name="screen_keys_place">Așază</string>
     <string name="screen_keys_hide">Ascunde</string>

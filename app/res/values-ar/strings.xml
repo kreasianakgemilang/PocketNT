@@ -127,8 +127,11 @@
     <string name="display_restart_about">يسري الحجم الجديد بعد إعادة تشغيل ويندوز.</string>
     <string name="bar_keyboard">لوحة المفاتيح</string>
     <string name="keyboard_button">زر لوحة المفاتيح على الشاشة</string>
-    <string name="keyboard_back">زر الرجوع في Android يفتح لوحة المفاتيح</string>
-    <string name="keyboard_back_on">زر الرجوع يفتح لوحة المفاتيح الآن. للخروج استخدم زر الشاشة الرئيسية.</string>
+    <string name="back_title">زر الرجوع في Android</string>
+    <string name="back_line">زر الرجوع في Android: %1$s</string>
+    <string name="back_leave">الخروج من PocketNT</string>
+    <string name="back_keyboard">فتح لوحة المفاتيح</string>
+    <string name="back_taskview">إظهار عرض المهام</string>
     <string name="screen_keys">مفاتيح على الشاشة</string>
     <string name="screen_keys_place">تحديد المواضع</string>
     <string name="screen_keys_hide">إخفاء</string>

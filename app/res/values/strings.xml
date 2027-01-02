@@ -118,8 +118,11 @@
     <string name="keyboard_layouts_restart">Save your work before restarting Windows. Alt+Shift changes languages. Ctrl+Right Shift goes to the next keyboard, Ctrl+Left Shift to the previous one, as on Windows.</string>
     <string name="keyboard_only">%1$s is the only keyboard for this language. Use Alt+Shift to change languages.</string>
     <string name="keyboard_button">Keyboard button on the screen</string>
-    <string name="keyboard_back">Android\'s Back opens the keyboard</string>
-    <string name="keyboard_back_on">Back opens the keyboard now. Android\'s Home leaves PocketNT.</string>
+    <string name="back_title">Android\'s Back</string>
+    <string name="back_line">Android\'s Back: %1$s</string>
+    <string name="back_leave">Leaves PocketNT</string>
+    <string name="back_keyboard">Opens the keyboard</string>
+    <string name="back_taskview">Shows Task View</string>
     <string name="screen_keys">Keys on the screen</string>
     <string name="screen_keys_place">Put in place</string>
     <string name="screen_keys_hide">Hide</string>

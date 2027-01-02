@@ -110,8 +110,11 @@
     <string name="awake_off">Ekran wyłącza się zgodnie z ustawieniami Androida, chyba że potrzebuje go program, na przykład odtwarzacz wideo.</string>
     <string name="bar_keyboard">Klawiatura</string>
     <string name="keyboard_button">Przycisk klawiatury na ekranie</string>
-    <string name="keyboard_back">Wstecz w Androidzie otwiera klawiaturę</string>
-    <string name="keyboard_back_on">Wstecz otwiera teraz klawiaturę. Aby opuścić PocketNT, użyj ekranu głównego Androida.</string>
+    <string name="back_title">Wstecz w Androidzie</string>
+    <string name="back_line">Wstecz w Androidzie: %1$s</string>
+    <string name="back_leave">Opuszcza PocketNT</string>
+    <string name="back_keyboard">Otwiera klawiaturę</string>
+    <string name="back_taskview">Pokazuje widok zadań</string>
     <string name="screen_keys">Klawisze na ekranie</string>
     <string name="screen_keys_place">Rozmieść</string>
     <string name="screen_keys_hide">Ukryj</string>

@@ -998,7 +998,7 @@ abstract class PanelActivity extends Activity implements Link.Listener {
         keyboardButton.setVisibility(!externalKeysShown() && wantsKeyboardButton() && !keyboardShown && !softShown() ? View.VISIBLE : View.GONE);
         if (keyboardButtonSwitch == null) return;
         keyboardButtonSwitch.setText(wantsKeyboardButton() ? "\u2713 " + getString(R.string.keyboard_button) : getString(R.string.keyboard_button));
-        backSwitch.setText(backOpensKeyboard() ? "\u2713 " + getString(R.string.keyboard_back) : getString(R.string.keyboard_back));
+        backSwitch.setText(getString(R.string.back_line, backNames()[backDoes()]));
     }
 
     /** What opens the keyboard, besides a tap where text goes. */
@@ -1008,17 +1008,34 @@ abstract class PanelActivity extends Activity implements Link.Listener {
             getSharedPreferences("app", MODE_PRIVATE).edit().putBoolean("keyboard button", !wantsKeyboardButton()).apply();
             matchKeyboardButton();
         });
-        backSwitch = barButton(R.string.keyboard_back, R.drawable.ic_menu_back, () -> {
-            boolean on = !backOpensKeyboard();
-            getSharedPreferences("app", MODE_PRIVATE).edit().putBoolean("keyboard back", on).apply();
-            matchKeyboardButton();
-            if (on) Toast.makeText(this, R.string.keyboard_back_on, Toast.LENGTH_LONG).show();
-        });
+        backSwitch = barButton(R.string.back_title, R.drawable.ic_menu_back, this::chooseBack);
         matchKeyboardButton();
     }
 
-    private boolean backOpensKeyboard() {
-        return getSharedPreferences("app", MODE_PRIVATE).getBoolean("keyboard back", false);
+    /** Android's Back, of three ways: leaving PocketNT as it always did, opening the keyboard, or showing Task View. */
+    private void chooseBack() {
+        new AlertDialog.Builder(this).setTitle(R.string.back_title)
+                .setSingleChoiceItems(backNames(), backDoes(), (d, i) -> {
+                    d.dismiss();
+                    getSharedPreferences("app", MODE_PRIVATE).edit()
+                            .putString("back does", i == BACK_KEYBOARD ? "keyboard" : i == BACK_TASKVIEW ? "taskview" : "leave").apply();
+                    matchKeyboardButton();
+                })
+                .setNegativeButton(R.string.cancel, null).show();
+    }
+
+    private static final int BACK_LEAVE = 0, BACK_KEYBOARD = 1, BACK_TASKVIEW = 2;
+
+    private String[] backNames() {
+        return new String[] {getString(R.string.back_leave), getString(R.string.back_keyboard), getString(R.string.back_taskview)};
+    }
+
+    /** What Back does; who had it open the keyboard before that was a choice keeps that. */
+    private int backDoes() {
+        SharedPreferences prefs = getSharedPreferences("app", MODE_PRIVATE);
+        String now = prefs.getString("back does", null);
+        if (now == null) return prefs.getBoolean("keyboard back", false) ? BACK_KEYBOARD : BACK_LEAVE;
+        return now.equals("keyboard") ? BACK_KEYBOARD : now.equals("taskview") ? BACK_TASKVIEW : BACK_LEAVE;
     }
 
     /** Whether Back was for the keyboard: for who wants no button on the screen. With a keyboard of their own it leaves the app as ever. */
@@ -1027,10 +1044,17 @@ abstract class PanelActivity extends Activity implements Link.Listener {
             soft.close();
             return true;
         }
-        if (panel == null || !panel.isShown() || link() == null || !backOpensKeyboard()) return false;
+        if (panel == null || !panel.isShown() || link() == null || backDoes() != BACK_KEYBOARD) return false;
         Configuration c = getResources().getConfiguration();
         if (c.keyboard == Configuration.KEYBOARD_QWERTY && c.hardKeyboardHidden == Configuration.HARDKEYBOARDHIDDEN_NO) return false;
         panel.showKeyboard(!keyboardShown);  // an open keyboard mostly takes Back for itself
+        return true;
+    }
+
+    /** Whether Back was for Task View in Windows, as the taskbar's button shows it; without Windows on screen it is not. */
+    protected boolean backForTaskView() {
+        if (backDoes() != BACK_TASKVIEW || !session.running() || panel == null) return false;
+        panel.taskView();
         return true;
     }
 

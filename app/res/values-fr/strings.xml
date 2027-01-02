@@ -110,8 +110,11 @@
     <string name="awake_off">L\'écran s\'éteint selon les paramètres d\'Android, sauf quand un programme en a besoin, comme un lecteur vidéo.</string>
     <string name="bar_keyboard">Clavier</string>
     <string name="keyboard_button">Bouton du clavier à l\'écran</string>
-    <string name="keyboard_back">Retour d\'Android ouvre le clavier</string>
-    <string name="keyboard_back_on">Retour ouvre maintenant le clavier. Accueil d\'Android permet de quitter PocketNT.</string>
+    <string name="back_title">Retour d\'Android</string>
+    <string name="back_line">Retour d\'Android : %1$s</string>
+    <string name="back_leave">Quitte PocketNT</string>
+    <string name="back_keyboard">Ouvre le clavier</string>
+    <string name="back_taskview">Affiche la vue des tâches</string>
     <string name="screen_keys">Touches à l’écran</string>
     <string name="screen_keys_place">Placer</string>
     <string name="screen_keys_hide">Masquer</string>

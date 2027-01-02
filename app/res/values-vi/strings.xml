@@ -92,8 +92,11 @@
     <string name="awake_off">Màn hình tắt theo chế độ cài đặt của Android, trừ khi có chương trình cần màn hình, chẳng hạn như trình phát video.</string>
     <string name="bar_keyboard">Bàn phím</string>
     <string name="keyboard_button">Nút bàn phím trên màn hình</string>
-    <string name="keyboard_back">Nút Quay lại của Android mở bàn phím</string>
-    <string name="keyboard_back_on">Giờ Quay lại sẽ mở bàn phím. Để rời PocketNT, dùng nút Màn hình chính của Android.</string>
+    <string name="back_title">Nút Quay lại của Android</string>
+    <string name="back_line">Nút Quay lại của Android: %1$s</string>
+    <string name="back_leave">Rời PocketNT</string>
+    <string name="back_keyboard">Mở bàn phím</string>
+    <string name="back_taskview">Hiện Xem tác vụ</string>
     <string name="screen_keys">Phím trên màn hình</string>
     <string name="screen_keys_place">Sắp đặt</string>
     <string name="screen_keys_hide">Ẩn</string>

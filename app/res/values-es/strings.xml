@@ -107,8 +107,11 @@
     <string name="awake_off">La pantalla se apaga según los ajustes de Android, salvo mientras la necesite un programa, como un reproductor de vídeo.</string>
     <string name="bar_keyboard">Teclado</string>
     <string name="keyboard_button">Botón del teclado en la pantalla</string>
-    <string name="keyboard_back">Atrás de Android abre el teclado</string>
-    <string name="keyboard_back_on">Ahora Atrás abre el teclado. Para salir de PocketNT, use Inicio de Android.</string>
+    <string name="back_title">Atrás de Android</string>
+    <string name="back_line">Atrás de Android: %1$s</string>
+    <string name="back_leave">Sale de PocketNT</string>
+    <string name="back_keyboard">Abre el teclado</string>
+    <string name="back_taskview">Muestra Vista de tareas</string>
     <string name="screen_keys">Teclas en la pantalla</string>
     <string name="screen_keys_place">Colocar</string>
     <string name="screen_keys_hide">Ocultar</string>

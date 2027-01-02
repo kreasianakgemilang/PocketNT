@@ -106,8 +106,11 @@
     <string name="keyboard_layouts_restart">重启 Windows 前请先保存。Alt+Shift 切换语言。和 Windows 上一样，Ctrl+右 Shift 切到下一个键盘，Ctrl+左 Shift 切到上一个。</string>
     <string name="keyboard_only">这种语言只有“%1$s”这一个键盘。用 Alt+Shift 切换语言。</string>
     <string name="keyboard_button">屏幕上的键盘按钮</string>
-    <string name="keyboard_back">用 Android 的返回键打开键盘</string>
-    <string name="keyboard_back_on">现在返回键用来打开键盘。离开 PocketNT 请按主屏幕键。</string>
+    <string name="back_title">Android 的返回键</string>
+    <string name="back_line">Android 的返回键：%1$s</string>
+    <string name="back_leave">离开 PocketNT</string>
+    <string name="back_keyboard">打开键盘</string>
+    <string name="back_taskview">显示任务视图</string>
     <string name="screen_keys">屏幕上的按键</string>
     <string name="screen_keys_place">摆放</string>
     <string name="screen_keys_hide">隐藏</string>

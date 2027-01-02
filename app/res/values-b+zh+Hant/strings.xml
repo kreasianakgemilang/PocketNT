@@ -92,8 +92,11 @@
     <string name="awake_off">螢幕會依 Android 的設定關閉，但影片播放器等程式需要螢幕時不會關閉。</string>
     <string name="bar_keyboard">鍵盤</string>
     <string name="keyboard_button">螢幕上的鍵盤按鈕</string>
-    <string name="keyboard_back">用 Android 的返回鍵開啟鍵盤</string>
-    <string name="keyboard_back_on">現在返回鍵用來開啟鍵盤。離開 PocketNT 請按主畫面鍵。</string>
+    <string name="back_title">Android 的返回鍵</string>
+    <string name="back_line">Android 的返回鍵：%1$s</string>
+    <string name="back_leave">離開 PocketNT</string>
+    <string name="back_keyboard">開啟鍵盤</string>
+    <string name="back_taskview">顯示工作檢視</string>
     <string name="screen_keys">螢幕上的按鍵</string>
     <string name="screen_keys_place">擺放</string>
     <string name="screen_keys_hide">隱藏</string>

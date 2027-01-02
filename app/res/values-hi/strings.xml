@@ -110,8 +110,11 @@
     <string name="awake_off">स्क्रीन Android की सेटिंग के हिसाब से बंद होगी, लेकिन तब नहीं जब वीडियो प्लेयर जैसे किसी प्रोग्राम को इसकी ज़रूरत हो.</string>
     <string name="bar_keyboard">कीबोर्ड</string>
     <string name="keyboard_button">स्क्रीन पर कीबोर्ड बटन</string>
-    <string name="keyboard_back">Android का Back कीबोर्ड खोलता है</string>
-    <string name="keyboard_back_on">अब Back कीबोर्ड खोलता है। PocketNT से बाहर जाने के लिए Android का Home दबाएँ।</string>
+    <string name="back_title">Android का Back</string>
+    <string name="back_line">Android का Back: %1$s</string>
+    <string name="back_leave">PocketNT छोड़ता है</string>
+    <string name="back_keyboard">कीबोर्ड खोलता है</string>
+    <string name="back_taskview">टास्क व्यू दिखाता है</string>
     <string name="screen_keys">स्क्रीन पर कुंजियाँ</string>
     <string name="screen_keys_place">जगह तय करें</string>
     <string name="screen_keys_hide">छिपाएँ</string>

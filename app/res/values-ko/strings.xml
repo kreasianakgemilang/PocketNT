@@ -92,8 +92,11 @@
     <string name="awake_off">화면이 Android 설정에 따라 꺼집니다. 단, 동영상 플레이어처럼 화면이 필요한 프로그램이 실행 중일 때는 꺼지지 않습니다.</string>
     <string name="bar_keyboard">키보드</string>
     <string name="keyboard_button">화면의 키보드 버튼</string>
-    <string name="keyboard_back">Android의 뒤로 버튼으로 키보드 열기</string>
-    <string name="keyboard_back_on">이제 뒤로 버튼이 키보드를 엽니다. PocketNT에서 나가려면 Android의 홈 버튼을 누르세요.</string>
+    <string name="back_title">Android의 뒤로 버튼</string>
+    <string name="back_line">Android의 뒤로 버튼: %1$s</string>
+    <string name="back_leave">PocketNT 나가기</string>
+    <string name="back_keyboard">키보드 열기</string>
+    <string name="back_taskview">작업 보기 표시</string>
     <string name="screen_keys">화면 위의 키</string>
     <string name="screen_keys_place">배치하기</string>
     <string name="screen_keys_hide">숨기기</string>

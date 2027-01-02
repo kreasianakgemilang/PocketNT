@@ -110,8 +110,11 @@
     <string name="awake_off">Ekran Android ayarlarına göre kapanır; ancak video oynatıcı gibi bir program açıkken kapanmaz.</string>
     <string name="bar_keyboard">Klavye</string>
     <string name="keyboard_button">Ekranda klavye düğmesi</string>
-    <string name="keyboard_back">Android\'in Geri tuşu klavyeyi açar</string>
-    <string name="keyboard_back_on">Geri artık klavyeyi açıyor. PocketNT\'den çıkmak için Android\'in Ana Ekran tuşunu kullanın.</string>
+    <string name="back_title">Android\'in Geri tuşu</string>
+    <string name="back_line">Android\'in Geri tuşu: %1$s</string>
+    <string name="back_leave">PocketNT\'den çıkar</string>
+    <string name="back_keyboard">Klavyeyi açar</string>
+    <string name="back_taskview">Görev Görünümü\'nü gösterir</string>
     <string name="screen_keys">Ekrandaki tuşlar</string>
     <string name="screen_keys_place">Yerleştir</string>
     <string name="screen_keys_hide">Gizle</string>
